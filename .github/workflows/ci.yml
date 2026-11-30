@@ -27,7 +27,7 @@ jobs:
         with:
           java-version: "${{matrix.java}}"
           distribution: zulu
-      - uses: sbt/setup-sbt@v1.5.15
+      - uses: sbt/setup-sbt@v1.5.16
       - run: sbt -v -J-Xss8m
              --server
              -Dsbt.traces=true
