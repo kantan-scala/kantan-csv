@@ -17,7 +17,7 @@ jobs:
         with:
           client-id: 1565841
           private-key: ${{ secrets.KANTAN_BOT_KEY }}
-      - uses: scala-steward-org/scala-steward-action@v2.97.0
+      - uses: scala-steward-org/scala-steward-action@v2.98.0
         with:
           github-token: ${{ steps.app-token.outputs.token }}
           author-email: "220091877+kantan-bot[bot]@users.noreply.github.com"
