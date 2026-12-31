@@ -2,7 +2,7 @@ addSbtPlugin("com.github.xuwei-k" % "test-times-plugin" % "0.1.2")
 
 addSbtPlugin("com.github.sbt" % "sbt-jmh" % "0.4.9")
 
-addSbtPlugin("org.wartremover" % "sbt-wartremover" % "3.6.3")
+addSbtPlugin("org.wartremover" % "sbt-wartremover" % "3.7.0")
 
 addSbtPlugin("com.github.sbt" % "sbt-header" % "5.11.0")
 
