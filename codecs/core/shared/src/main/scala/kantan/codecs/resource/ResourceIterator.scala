@@ -113,6 +113,7 @@ trait ResourceIterator[+A] extends java.io.Closeable {
       }
     }
 
+  @SuppressWarnings(Array("org.wartremover.warts.CatchThrowable"))
   final def next(): A =
     lastError match {
       case Some(e) =>
